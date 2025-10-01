@@ -1,4 +1,10 @@
-# What are the best Systems? New Perspectives on NLP Benchmarking
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+
+# QUEL EST LE MEILLEUR SYSTÈME ? EVALUER LES RÉSEAUX PRÉ-ENTRAÎNÉS À L’ÈRE DU MULTI-TÂCHES - 2022/03/11
 
 
 In Machine Learning, a benchmark refers to an ensemble of datasets associated with one or multiple metrics together with a way to aggregate different systems performances. They are instrumental in  
@@ -22,6 +28,16 @@ We provide here a CLI tool to provide an alternative to mean aggregation.
 * [Pierre Colombo](https://scholar.google.com/citations?user=yPoMt8gAAAAJ&hl=fr)
 * [Nathan Noiry](https://noiry.perso.math.cnrs.fr/)
 * [Ekhine Irurozki](https://scholar.google.com/citations?user=thlVrqIAAAAJ&hl=es)
+
+# Table of contents
+
+1. [**Presentations**](#presentations)
+2. [**Goal**](#goal)
+3. [**Overview**](#overview)
+4. [**Aggregation when Instance Level Information is available**](#aggregation-when-instance-level-information-is-available)
+5. [**Reproducing the paper results**](#reproducing-the-paper-results)
+6. [**Usage**](#usage)
+6. [**Acknowledgements**](#acknowledgements)
 
 ## Presentations :
 
